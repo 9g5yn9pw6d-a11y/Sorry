@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Othoi</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #ff9a9e, #fad0c4);
+      color: #333;
+      text-align: center;
+    }
+    .page {
+      display: none;
+      padding: 50px 20px;
+    }
+    .active {
+      display: block;
+    }
+    button {
+      margin-top: 30px;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 25px;
+      background-color: #ff4b5c;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #e84150;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Page 1 -->
+  <div class="page active" id="page1">
+    <h1>I'm Sorry, Othoi</h1>
+    <p>
+      Othoi, I know I made a mistake and I truly regret it.  
+      You're not just someone I like, you're someone I deeply care about.  
+      I never wanted to hurt you, even a little.  
+      Please know that my intentions were never wrong, and I value you more than I can explain.
+    </p>
+    <button onclick="nextPage(2)">Next</button>
+  </div>
+
+  <!-- Page 2 -->
+  <div class="page" id="page2">
+    <h1>What I Feel</h1>
+    <p>• I miss the way everything feels lighter when you're around.</p>
+    <p>• I keep thinking about you more than I should.</p>
+    <p>• It hurts knowing I upset someone so special to me.</p>
+    <button onclick="nextPage(3)">Next</button>
+  </div>
+
+  <!-- Page 3 -->
+  <div class="page" id="page3">
+    <h1>You Are Special</h1>
+    <p>
+      The way you talk to me… it’s different. It feels warm, real, and comforting.  
+      The way you make me feel… it’s something I can’t explain properly, but it’s rare and beautiful.  
+      You make ordinary moments feel special without even trying.
+    </p>
+    <button onclick="nextPage(4)">Next</button>
+  </div>
+
+  <!-- Page 4 -->
+  <div class="page" id="page4">
+    <h1>I'm Really Sorry</h1>
+    <p>I'm sorry, Othoi.</p>
+    <button onclick="alert('Thank you for reading ❤️')">Okay</button>
+  </div>
+
+  <script>
+    function nextPage(pageNumber) {
+      let pages = document.querySelectorAll('.page');
+      pages.forEach(page => page.classList.remove('active'));
+      document.getElementById('page' + pageNumber).classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
